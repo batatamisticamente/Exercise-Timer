@@ -3,11 +3,24 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Exercise Timers</title>
+    <title>Timers</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <span>Exercise Timers</span>
+        <span>Timers</span>
+    <div id="container"></div>
     <span id="CountDown"></span>
-    <script src="main.js"></script>
+    <button id="AddButton"><span class="CenterText">+</span></button>
+    <div id="AddTimerScreen">
+        <span class="SpanTitle">Create Timer</span>
+        <input id="Hours" style="margin-left: 10px" class="numberInputs" type="number"></input>
+        <span class="numberDivisors">:</span>
+        <input id="Minutes" class="numberInputs" type="number"></input>
+        <span class="numberDivisors">:</span>
+        <input id="Seconds" class="numberInputs" type="number"></input>
+        <button id="Create">Create</button>
+        <button id="CloseAddTimerScreen"></button>
+    </div>
+        <script src="main.js"></script>
 </body>
 </html>
